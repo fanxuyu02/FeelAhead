@@ -1,5 +1,5 @@
 # GripForceBench
-
+https://github.com/fanxuyu02/GripForceBench/blob/main/GripForceBench.en.mp4
 [English video](./GripForceBench.en.mp4) · [Mandarin video](./GripForceBench.zh.mp4)
 
 **GripForceBench** is a MuJoCo simulation benchmark for adaptive grasping. It lets researchers compare how different control policies adjust grip force to lift unfamiliar objects of varying stiffness, weight and surface friction without dropping or damaging them.
